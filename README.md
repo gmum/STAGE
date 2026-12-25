@@ -2,7 +2,7 @@
 
 # STAGE: Subspace-Targeted Affine Generative Erasure for Text-to-3D Models
 
-[Karol Dziekan](https://www.linkedin.com/in/karol-dziekan/)<sup>1</sup>, [Przemysław Spurek](https://scholar.google.com/citations?hl=en&user=0kp0MbgAAAAJ)<sup>1,2</sup>, [Dawid Malarz](https://www.linkedin.com/in/dawid-malarz/)<sup>1,2</sup>
+[Karol Dziekan](https://karoldziekan.com/)<sup>1</sup>, [Przemysław Spurek](https://scholar.google.com/citations?hl=en&user=0kp0MbgAAAAJ)<sup>1,2</sup>, [Dawid Malarz](https://www.linkedin.com/in/dawid-malarz/)<sup>1,2</sup>
 
 <sup>1</sup> Jagiellonian University &nbsp;&nbsp; <sup>2</sup> IDEAS Research Institute
 
